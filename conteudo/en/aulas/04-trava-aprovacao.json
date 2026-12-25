@@ -36,7 +36,7 @@
           "titulo": "Allowed",
           "sub": "read-only",
           "icone": "check",
-          "detalhe": "Commands on the read-only list, such as ls, cat, and pwd, run with the default perigosos policy.",
+          "detalhe": "Commands on the read list, such as ls, cat, and pwd, run under the default perigosos policy, as long as they read only inside the workspace folder.",
           "itens": [
             {
               "t": "ls → runs",
@@ -80,7 +80,7 @@
           "titulo": "Classify",
           "sub": "before acting",
           "texto": [
-            "Only what’s on the read-only list runs directly. Everything else asks for approval; this is safer than a short list of forbidden words."
+            "Only what is on the read list, and inside the workspace folder, goes straight through. Everything else asks for approval; that is safer than a short list of forbidden words."
           ]
         },
         {

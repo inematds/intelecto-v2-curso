@@ -36,7 +36,7 @@
           "titulo": "Libre",
           "sub": "solo lectura",
           "icone": "check",
-          "detalhe": "Los comandos de la lista de lectura, como ls, cat y pwd, se ejecutan con la política predeterminada perigosos.",
+          "detalhe": "Los comandos de la lista de lectura, como ls, cat y pwd, se ejecutan con la política predeterminada perigosos, siempre que lean solo dentro de la carpeta de trabajo.",
           "itens": [
             {
               "t": "ls → ejecuta",
@@ -80,7 +80,7 @@
           "titulo": "Clasificar",
           "sub": "antes de actuar",
           "texto": [
-            "Solo lo que está en la lista de lectura pasa directamente. El resto pide aprobación; esto es más seguro que una lista corta de palabras prohibidas."
+            "Solo lo que está en la lista de lectura, y dentro de la carpeta de trabajo, pasa directo. El resto pide aprobación; eso es más seguro que una lista corta de palabras prohibidas."
           ]
         },
         {

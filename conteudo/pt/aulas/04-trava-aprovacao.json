@@ -36,7 +36,7 @@
           "titulo": "Livre",
           "sub": "só leitura",
           "icone": "check",
-          "detalhe": "Comandos da lista de leitura, como ls, cat e pwd, rodam com a política padrão perigosos.",
+          "detalhe": "Comandos da lista de leitura, como ls, cat e pwd, rodam com a política padrão perigosos, desde que leiam só dentro da pasta de trabalho.",
           "itens": [
             {
               "t": "ls → roda",
@@ -80,7 +80,7 @@
           "titulo": "Classificar",
           "sub": "antes de agir",
           "texto": [
-            "Só o que está na lista de leitura passa direto. O restante pede aprovação; isso é mais seguro que uma lista curta de palavras proibidas."
+            "Só o que está na lista de leitura, e dentro da pasta de trabalho, passa direto. O restante pede aprovação; isso é mais seguro que uma lista curta de palavras proibidas."
           ]
         },
         {
